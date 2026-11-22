@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio personnel d'Abderrazzaq Mojahid — IT Enthusiast et Web Developer.">
+  <meta name="theme-color" content="#0b0b12">
+  <title>Abderrazzaq Mojahid | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div> 
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigation principale">
+      <a class="brand" href="#home" aria-label="Accueil">AM<span>.</span></a>
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link nav-contact" href="#contact">Contact <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-anchor" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> DISPONIBLE POUR DE NOUVELLES OPPORTUNITÉS</p>
+          <p class="hero-kicker">Bonjour, je suis</p>
+          <h1>Abderrazzaq<br><span>Mojahid.</span></h1>
+          <h2>Web Developer</h2>
+          <p class="hero-description">
+            Diplômé en Système d'information et transformation digitale,
+            je m'intéresse au développement web, aux technologies de
+            l'information et aux solutions digitales.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Me contacter <span>↗</span></a>
+            <a class="button button-ghost" href="cv.pdf" download>Télécharger mon CV <span>↓</span></a>
+          </div>
+          <div class="hero-social">
+            <span>RETROUVEZ-MOI</span>
+            <a href="https://www.linkedin.com/in/abderrazzaq-mojahid/" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">LinkedIn ↗</a>
+            <a href="https://github.com/mojahidAB2" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <!-- Remplacez images/profile.jpg par votre photo -->
+            <img src="profil.jpg" alt="Photo de profil d'Abderrazzaq Mojahid"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="portrait-placeholder"><span>AM</span><small>VOTRE PHOTO</small></div>
+          </div>
+          <div class="floating-card card-top"><span class="card-icon">✦</span><div><strong>Digital</strong><small>Mindset</small></div></div>
+          <div class="floating-card card-bottom"><span class="code-icon">&lt;/&gt;</span><div><strong>Web</strong><small>Development</small></div></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section section-anchor" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / À PROPOS</p>
+          <h2>Un profil à la rencontre<br>de la <span>technique</span> et du digital.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead">Je suis Abderrazzaq Mojahid, diplômé en Système d'information et transformation digitale à la Faculté des Sciences et Techniques de Settat.</p>
+            <p>Mon parcours m'a permis d'acquérir des bases en informatique, programmation, bases de données et technologies web. Je souhaite continuer à développer mes compétences et contribuer à des projets concrets et utiles.</p>
+            <div class="about-tags"><span>Curiosité</span><span>Apprentissage continu</span><span>Esprit analytique</span></div>
+          </div>
+          <div class="education reveal">
+            <h3>Formation académique</h3>
+            <article class="education-item">
+              <span class="timeline-dot"></span>
+              <div><p class="date">2024 — 2025</p><h4>Licence SITD</h4><p>Système d'information et transformation digitale</p><small>Faculté des Sciences et Techniques · Settat</small></div>
+            </article>
+            <article class="education-item">
+              <span class="timeline-dot"></span>
+              <div><p class="date">2023 — 2024</p><h4>DEUST MIP</h4><p>Mathématiques, Informatique, Physique</p><small>Faculté des Sciences et Techniques · Settat</small></div>
+            </article>
+            <article class="education-item">
+              <span class="timeline-dot"></span>
+              <div><p class="date">2020 — 2021</p><h4>Baccalauréat</h4><p>option physique</p><small>lycée abdelah ibrahim · ben geurir</small></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt section-anchor" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / COMPÉTENCES</p>
+          <h2>Mes outils <span>techniques.</span></h2>
+          <p>Des connaissances que je mobilise et que je continue à approfondir.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-symbol">01</div><h3>Développement Web</h3><div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div></article>
+          <article class="skill-card reveal"><div class="skill-symbol">02</div><h3>Programmation</h3><div class="skill-list"><span>Java</span><span>C</span></div></article>
+          <article class="skill-card reveal"><div class="skill-symbol">03</div><h3>Bases de données</h3><div class="skill-list"><span>MySQL</span><span>Oracle</span></div></article>
+          <article class="skill-card reveal"><div class="skill-symbol">04</div><h3>Outils & logiciels</h3><div class="skill-list"><span>Visual Studio Code</span><span>Eclipse</span><span>Code::Blocks</span><span>MATLAB</span><span>Microsoft Office</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / EXPÉRIENCE</p>
+          <h2>Mon parcours <span>professionnel.</span></h2>
+          <p>Mes expériences en entreprise et les environnements que j'ai découverts.</p>
+        </div>
+        <div class="experience-list">
+          <a class="experience-card reveal" href="https://www.predictivemind.ma/en/" target="_blank" rel="noopener noreferrer" aria-label="Visiter le site PredictiveMind">
+            <div class="experience-date">AVRIL — JUIN 2025</div>
+            <div class="experience-content"><p class="experience-type">STAGE</p><h3>PredictiveMind</h3><p class="muted">Oujda, Maroc</p><p>Stage professionnel. Les missions et responsabilités seront précisées ici.</p></div>
+            <span class="experience-arrow">↗</span>
+          </a>
+          <article class="experience-card reveal">
+            <div class="experience-date">JUILLET — SEPTEMBRE 2024</div>
+            <div class="experience-content"><p class="experience-type">STAGE</p><h3>STE TO FREEARTEC</h3><p class="muted">Ben Guerir, Maroc</p><p>Stage professionnel. Les missions et responsabilités seront précisées ici.</p></div>
+            <span class="experience-arrow">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section section-anchor" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">04 / CONTACT</p>
+          <h2>Parlons de votre<br><span>prochain projet.</span></h2>
+          <p>Vous avez une opportunité, une idée ou souhaitez simplement échanger ? N'hésitez pas à me contacter.</p>
+          <div class="contact-links">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdelrrazzaqmojahid6@gmail.com" target="_blank" rel="noopener noreferrer">abdelrrazzaqmojahid6@gmail.com <span>↗</span></a>
+            <a href="https://www.linkedin.com/in/abderrazzaq-mojahid/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+            <a href="https://github.com/mojahidAB2" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <label for="name">Nom</label><input id="name" name="name" type="text" placeholder="Votre nom" required>
+          <label for="email">Adresse e-mail</label><input id="email" name="email" type="email" placeholder="nom@exemple.com" required>
+          <label for="subject">Sujet</label><input id="subject" name="subject" type="text" placeholder="Objet de votre message" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Votre message..." required></textarea>
+          <button class="button button-primary" type="submit">Préparer mon message <span>↗</span></button>
+          <p class="form-note">Le formulaire ouvrira Gmail pour préparer votre message. Aucun message n'est stocké sur ce site.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand" href="#home">AM<span>.</span></a><p>© 2026 Abderrazzaq Mojahid. Tous droits réservés.</p><a href="#home" class="back-top">Retour en haut ↑</a></div>
+  </footer>
+</body>
+</html>
