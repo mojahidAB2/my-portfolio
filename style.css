@@ -227,3 +227,18 @@ button, input, textarea { font: inherit; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Projets + listes d'expérience */
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.project-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px; transition: transform .25s, border-color .25s; }
+.project-card:hover { transform: translateY(-6px); border-color: rgba(168,85,247,.55); }
+.project-card h3 { font: 600 1.4rem var(--display); }
+.project-card p { color: #c4bfce; font-size: .9rem; }
+.project-card .project-role { color: var(--purple-light); }
+.project-card .project-tags { margin-top: auto; }
+.project-link { color: var(--purple-light); font-size: .9rem; font-weight: 500; }
+.project-link:hover { text-decoration: underline; }
+.exp-list { margin-top: 10px; padding-left: 18px; color: #c4bfce; font-size: .88rem; }
+.exp-list li { margin-bottom: 4px; }
+@media (max-width: 900px) { .projects-grid { grid-template-columns: 1fr; } }
+.project-card, .project-card * { text-align: left !important; }
